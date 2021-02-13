@@ -1,6 +1,6 @@
 ## Welcome to the PojavLauncher wiki!
 
-PojavLauncher, a next Minecraft Java Launcher for Android support Android 5.0+ (including 7.0+)after Minecraft Launcher (net.minecraft.kdt, the old v1 one) and Boardwalk, the original app to create both **next gen app**.
+PojavLauncher, the first ever Minecraft: Java Edition launcher for iOS support iOS 12+, based on PojavLauncher Android and Boardwalk 2.
 
 ### Thanks to:
 - @zhuowei for Boardwalk original code.
