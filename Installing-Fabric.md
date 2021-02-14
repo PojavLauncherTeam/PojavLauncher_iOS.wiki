@@ -42,4 +42,4 @@ $
 ```
 - Go to `/var/mobile/Documents/minecraft/versions` find the installed Fabric, copy the name.
 - Back to version editor, paste the name.
-- Try several launch (it crashes).
+- Try several launch (if get crashes).
