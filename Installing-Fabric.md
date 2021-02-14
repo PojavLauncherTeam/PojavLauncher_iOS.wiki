@@ -48,7 +48,7 @@ $
 - [Get Sodium Fabric here](https://github.com/CaffeineMC/sodium-fabric/releases).
 - Copy the downloaded Sodium mod to `/var/mobile/Documents/minecraft/mods` folder (create if not exists).
 - Now launch Minecraft. **Do not join world yet!**
-- Go to Settings -> Video Settings -> Advanced -> Turn off these options
- • Compact vertex format
+- Go to Settings -> Video Settings -> Advanced -> Turn off these options<br>
+ • Compact vertex format<br>
  • Fog occlusion
 - Now you are ready to join world.
