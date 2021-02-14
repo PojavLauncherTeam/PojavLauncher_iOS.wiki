@@ -33,6 +33,6 @@ chmod -R +x /usr/lib/jvm/java-16-openjdk/bin
 ```
 INSTALL SUCCESSFUL
 ```
-- Go to `/var/mobile/Documents/minecraft/versions` find the installed Fabric, copy the name.
+- Go to `/var/mobile/Documents/minecraft/versions` find the installed OptiFine, copy the name.
 - Back to version editor, paste the name.
 - Try several launch (if get crashes).
