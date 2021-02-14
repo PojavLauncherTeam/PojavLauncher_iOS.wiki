@@ -33,12 +33,13 @@ Where:
 
 - If you got something like below, it means install successful.
 ```
-S/jrelog  (20248): Loading Fabric Installer: [Fabric installer version]
-S/jrelog  (20248): Using latest loader version
-S/jrelog  (20248): Installing [Minecraft version] with fabric [Loader version]
-S/jrelog  (20248): Done
-S/jrelog  (20248): Creating profile
-Java Exit code: 0
+Loading Fabric Installer: [Fabric installer version]
+Using latest loader version
+Installing [Minecraft version] with fabric [Loader version]
+Done
+Creating profile
+$
 ```
-- Back to version selector, swipe all the way down to the bottom, and Fabric will be there.
-- Select and try launch.
+- Go to `/var/mobile/Documents/minecraft/versions` find the installer Fabric, copy the name.
+- Back to version editor, paste the name.
+- Try several launch (it crashes).
