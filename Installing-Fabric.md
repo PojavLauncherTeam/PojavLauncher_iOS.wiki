@@ -52,3 +52,4 @@ $
  • Compact vertex format<br>
  • Fog occlusion
 - Now you are ready to join world.
+- Also, try with Lithium and Phosphor too.
