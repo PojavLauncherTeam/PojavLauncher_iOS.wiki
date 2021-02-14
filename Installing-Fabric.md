@@ -43,3 +43,12 @@ $
 - Go to `/var/mobile/Documents/minecraft/versions` find the installed Fabric, copy the name.
 - Back to version editor, paste the name.
 - Try several launch (if get crashes).
+
+### Bonus: installing Sodium Fabric
+- [Get Sodium Fabric here](https://github.com/CaffeineMC/sodium-fabric/releases).
+- Copy the downloaded Sodium mod to `/var/mobile/Documents/minecraft/mods` folder (create if not exists).
+- Now launch Minecraft. **Do not join world yet!**
+- Go to Settings -> Video Settings -> Advanced -> Turn off these options
+ • Compact vertex format
+ • Fog occlusion
+- Now you are ready to join world.
