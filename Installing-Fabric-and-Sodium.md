@@ -25,7 +25,7 @@
 chmod -R +x /usr/lib/jvm/java-16-openjdk/bin
 
 # Launch Fabric installer
-/usr/lib/jvm/java-16-openjdk/bin/java -jar /path/to/fabric-installer.jar client -dir . -mcversion [minecraft version]
+/usr/lib/jvm/java-16-openjdk/bin/java -jar /path/to/fabric-installer.jar client -dir /var/mobile/Documents/minecraft -mcversion [minecraft version]
 ```
 Where: 
 * /path/to/fabric-installer.jar: absolute path to Fabric installer jar file.
