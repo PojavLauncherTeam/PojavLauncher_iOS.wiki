@@ -25,10 +25,10 @@
 chmod -R +x /usr/lib/jvm/java-16-openjdk/bin
 
 # Launch Fabric installer
-/usr/lib/jvm/java-16-openjdk/bin/java -jar /path/to/fabric-installer.jar client -dir /var/mobile/Documents/minecraft -mcversion [minecraft version]
+/usr/lib/jvm/java-16-openjdk/bin/java -jar [path to fabric-installer.jar] client -dir /var/mobile/Documents/minecraft -mcversion [minecraft version]
 ```
 Where: 
-* /path/to/fabric-installer.jar: absolute path to Fabric installer jar file.
+* [path to fabric-installer.jar]: absolute path to Fabric installer jar file.
 * [minecraft version]: understand it, example: 1.16.4.
 
 - If you got something like below, it means install successful.
