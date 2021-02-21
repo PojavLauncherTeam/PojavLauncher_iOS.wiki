@@ -1,5 +1,5 @@
 ## Install Forge
-`launcher_profiles.json` is automatically created since v1.0.1. For v1.0, you need an extra step before continue:
+`launcher_profiles.json` is automatically created since v1.1. For v1.0, you need an extra step before continue:
 - Create `/var/mobile/Documents/minecraft/launcher_profiles.json`
 - Copy and paste contents below to the file.
 ```
