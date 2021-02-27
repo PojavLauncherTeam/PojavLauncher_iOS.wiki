@@ -26,8 +26,10 @@
 chmod -R +x /usr/lib/jvm/java-16-openjdk/bin
 
 # Launch Forge installer
-/usr/lib/jvm/java-16-openjdk/bin/java -cp forge-installer-headless.jar:forge-installer.jar me.xfl03.HeadlessInstaller -progress -installClient /var/mobile/Documents/minecraft
+/usr/lib/jvm/java-16-openjdk/bin/java -cp forge-installer-headless-1.0.1.jar:forge-installer.jar me.xfl03.HeadlessInstaller -progress -installClient /var/mobile/Documents/minecraft
 ```
+Remember replace these with correct installlers path!
+
 If at the end of log you got something like below, it means install successful.
 ```
 INSTALL SUCCESSFUL
