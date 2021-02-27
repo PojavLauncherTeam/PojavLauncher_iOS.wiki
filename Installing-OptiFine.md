@@ -26,7 +26,7 @@
 chmod -R +x /usr/lib/jvm/java-16-openjdk/bin
 
 # Launch OptiFine installer
-/usr/lib/jvm/java-16-openjdk/bin/java -jar <path to OptiInst.jar> <path to OptiFine_version_XXX.jar> /var/mobile/Documents/minecraft > optifine.log
+/usr/lib/jvm/java-16-openjdk/bin/java -jar [path to OptiInst.jar] [path to OptiFine_version_XXX.jar] /var/mobile/Documents/minecraft > optifine.log
 ```
 (since output log will be big so I added a redirect to file) 
 - Then check optifine.log file. If at the end of log you got something like below, it means install successful.
