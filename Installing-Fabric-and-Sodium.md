@@ -24,8 +24,11 @@
 # chmod for the first time
 chmod -R +x /usr/lib/jvm/java-16-openjdk/bin
 
+# There is a bug on Fabric Installer 0.7.1 that gives "Launcher directory not found". This command temporary fix that.
+cd /var/mobile/Documents/minecraft
+
 # Launch Fabric installer
-/usr/lib/jvm/java-16-openjdk/bin/java -jar [path to fabric-installer.jar] client -dir /var/mobile/Documents/minecraft -mcversion [minecraft version]
+/usr/lib/jvm/java-16-openjdk/bin/java -jar [path to fabric-installer.jar] client -dir . -mcversion [minecraft version]
 ```
 Where: 
 * [path to fabric-installer.jar]: absolute path to Fabric installer jar file.
