@@ -15,6 +15,7 @@
 ```
 
 ### Preparing and setup
+- Install a Terminal (or SSH your device).
 - Download OptiFine installer [here](https://optifine.net/downloads). Remember: **Installer** not **Universal**.
 - Download this installer helper [OptiInst.jar](https://github.com/PojavLauncherTeam/PojavLauncher/raw/aabc278f0571e2b116a665833decada35451ac48/app_pojavlauncher/src/main/assets/components/OptiInst.jar).
 
