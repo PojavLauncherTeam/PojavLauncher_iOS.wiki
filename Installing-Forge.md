@@ -15,6 +15,7 @@
 ```
 
 ### Preparing and setup
+- Install a Terminal (or SSH your device).
 - Download Forge installer [here](https://files.minecraftforge.net/). Remember: **Installer** not **Universal**.
 - Download this installer helper [Forge-headless.jar](https://github.com/xfl03/ForgeInstallerHeadless/releases/tag/1.0.1).
 
