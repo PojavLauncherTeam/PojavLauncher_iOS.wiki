@@ -15,6 +15,7 @@
 ```
 
 ### Preparing and setup
+- Install a Terminal (or SSH your device).
 - Download Fabric installer [here](https://fabricmc.net/use) then pick `Download Installer, universal .jar`.
 
 ### Install and launch
