@@ -33,7 +33,7 @@ cd /var/mobile/Documents/minecraft
 ```
 Where: 
 * [path to fabric-installer.jar]: absolute path to Fabric installer jar file.
-* [minecraft version]: understand it, example: 1.16.4.
+* [minecraft version]: just understand it :), example: 1.16.4.
 
 - If you got something like below, it means install successful.
 ```
