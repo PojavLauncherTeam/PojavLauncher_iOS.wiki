@@ -34,4 +34,4 @@ Now that you've read that, check out the page of the version you wish to have:
 [OptiFine](Getting-OptiFine)  
 [Forge](Getting-Forge)
 
-![](https://raw.githubusercontent.com/PojavLauncherTeam/wiki-assets/main/ios/MOV_0134.GIF)
+![](https://raw.githubusercontent.com/PojavLauncherTeam/wiki-assets/main/ios/MOV_0134.gif)
