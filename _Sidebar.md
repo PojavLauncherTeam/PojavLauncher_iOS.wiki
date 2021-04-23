@@ -1,6 +1,6 @@
 # PojavLauncher Wiki
 
-### [Home](https://github.com/Doregon/PojavLauncher_iOS/wiki)
+### [Home](Home)
 
 ### Using PojavLauncher
 
@@ -19,6 +19,6 @@
 * [Setting JVM arguments](Custom-Java-arguments)
 * [Making performance better](Making-performance-better)
 
-### [Contribution](https://github.com/Doregon/PojavLauncher_iOS/wiki/Contributing)
+### [Contribution](Contributing)
 
-### [Troubleshooting](https://github.com/Doregon/PojavLauncher_iOS/wiki/Troubleshooting)
+### [Troubleshooting](Troubleshooting)
