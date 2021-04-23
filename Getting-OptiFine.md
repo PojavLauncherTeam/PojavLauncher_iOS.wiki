@@ -30,7 +30,7 @@ You'll need a few things to go manually:
 
 4. Next, type this command to install OptiFine (if you symlinked Java as explained on the installing page, you can just type `java`):
 
-`/usr/lib/jvm/java-16-openjdk/bin/java -cp OptiInst.jar OptiFine_version_XXX.jar /var/mobile/Documents/minecraft`
+`/usr/lib/jvm/java-16-openjdk/bin/java -cp OptiInst.jar optiinst.OptiInst OptiFine_version_XXX.jar /var/mobile/Documents/Minecraft`
 
 **Tip:** If you don't want all of the output, add `> output.log` to the end of the command.
 
