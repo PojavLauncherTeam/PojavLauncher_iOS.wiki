@@ -22,7 +22,7 @@ Here's what you'll need to build PojavLauncher:
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 4. If you don't have it, install the JDK:  
-`brew install adoptopenjdk8`
+`brew install openjdk@8`
 
 5. Install the build prerequesites:  
 `brew install cmake wget ldid dpkg fakeroot gradle`
