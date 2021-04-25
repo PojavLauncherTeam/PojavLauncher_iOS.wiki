@@ -31,17 +31,19 @@ Here's what you'll need to build PojavLauncher:
 `git clone https://github.com/PojavLauncherTeam/PojavLauncher_iOS.git`
 
 7. Ensure that the scripts can run:  
-`cd PojavLauncher_iOS && chmod +x *.sh`
+`cd PojavLauncher_iOS && chmod +x scripts/*.sh`
 ## Compiling PojavLauncher
 
 1. First, we'll build the Java application:   
-`./build_javaapp.sh`
+`./scripts/build_javaapp.sh`
 
 2. Now it's time for the Storyboards and interface...  
-`./build_natives.sh`
+`./scripts/build_natives_cmake.sh` or `./scripts/build_natives_cmake.sh`.  
+**CMake Note:** Microsoft authentication may not work on build produced from this script.  
+**Clang Note:** If you plan on using another iOS SDK, you’ll need to edit this script to match where your SDK is located. You can also run `./scripts/actions_setup.sh` to download the 13.4 SDK and automatically change the settings.
 
 3. Next, we bring everything all together and sign the binaries!  
-`./build_package.sh`
+`./scripts/build_package.sh`
 
 You should now have a new .dev file sitting in front of you. Go ahead and install this on your iOS device and you're all good to go!
 
