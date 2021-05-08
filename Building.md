@@ -4,34 +4,27 @@ PojavLauncher can easily be built from source using a Mac and the scripts provid
 
 Here's what you'll need to build PojavLauncher:
 
-* Xcode 11.7 or later
-   * This version runs on **macOS 10.15.2 or later**.
-* iOS 13.4 SDK
-   * Although you'll be using the iOS 13 SDK, it will still run on iOS 12.
+* A version of Xcode that is capable of building for iOS 13.
+   * So, Xcode 11.0 or later. This means you need **macOS Mojave 10.14.4** or higher.
 * Java Development Kit (JDK) 8
 * Homebrew
 * `gradle`, `cmake`, `wget`, `ldid`, `dpkg` and `fakeroot`
 
 ## Grabbing dependencies
 
-1. Download Xcode 11.7 from [here](https://developer.apple.com/downloads/more). You don't need a paid Apple Developer account to access this page.
-
-2. Download the iOS 13.4 SDK. 
-
-3. If you don't have it, install Homebrew:  
+1. If you don't have it, install Homebrew:  
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
-4. If you don't have it, install the JDK:  
-`brew install openjdk@8`
-
-5. Install the build prerequesites:  
+3. Install the build prerequesites:  
 `brew install cmake wget ldid dpkg fakeroot gradle`
+    * Installing Gradle from Homebrew automatically installs the JDK, if you don’t have it.
 
-6. Clone the repository, or bring your own fork's URL:  
+4. Clone the repository, or bring your own fork's URL:  
 `git clone https://github.com/PojavLauncherTeam/PojavLauncher_iOS.git`
 
-7. Ensure that the scripts can run:  
+5. Ensure that the scripts can run:  
 `cd PojavLauncher_iOS && chmod +x scripts/*.sh`
+
 ## Compiling PojavLauncher
 
 1. First, we'll build the Java application:   
