@@ -38,9 +38,7 @@ Here's what you'll need to build PojavLauncher:
 `./scripts/build_javaapp.sh`
 
 2. Now it's time for the Storyboards and interface...  
-`./scripts/build_natives_cmake.sh` or `./scripts/build_natives_cmake.sh`.  
-**CMake Note:** Microsoft authentication may not work on build produced from this script.  
-**Clang Note:** If you plan on using another iOS SDK, you’ll need to edit this script to match where your SDK is located. You can also run `./scripts/actions_setup.sh` to download the 13.4 SDK and automatically change the settings.
+`./scripts/build_natives_cmake.sh` or `./scripts/build_natives_clang.sh`.  
 
 3. Next, we bring everything all together and sign the binaries!  
 `./scripts/build_package.sh`
