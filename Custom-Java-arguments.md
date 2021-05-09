@@ -1,4 +1,4 @@
-If you were using Java arguments that optimize garbage collection or increase the memory, you can still use them in PojavLauncher by writing them to a file called `overrideargs.txt`.
+If you were using Java arguments that optimize garbage collection or increase the memory, you can still use them in PojavLauncher by writing them to a file called `override_args.txt`.
 
 ## Before writing the file
 
@@ -11,7 +11,7 @@ An update to PojavLauncher changed where it looked for the arguments file. If yo
 
 ## Setting your own arguments
 
-First, create the `/var/mobile/Documents/.pojavlauncher/overrideargs.txt` file. Now you can get to messing with Java arguments. The way you enter them is with a dash and then the argument:
+First, create the `/var/mobile/Documents/.pojavlauncher/override_args.txt` file. Now you can get to messing with Java arguments. The way you enter them is with a dash and then the argument:
 
 `-Xmx3G`
 
