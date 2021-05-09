@@ -11,7 +11,7 @@ An update to PojavLauncher changed where it looked for the arguments file. If yo
 
 ## Setting your own arguments
 
-First, create the `/var/mobile/Documents/overrideargs.txt` file. Now you can get to messing with Java arguments. The way you enter them is with a dash and then the argument:
+First, create the `/var/mobile/Documents/.pojavlauncher/overrideargs.txt` file. Now you can get to messing with Java arguments. The way you enter them is with a dash and then the argument:
 
 `-Xmx3G`
 
