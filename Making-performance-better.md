@@ -8,7 +8,7 @@ To work around this, you'll need to grab overb0ard from Doregon's Repo. This pac
 
 To run the command, find out how much memory your device has. A good place to find out is [Blake's iOS Device Specification Grid](https://blakespot.com/ios_device_specifications_grid.html). Once you find your device's total memory, convert it to megabytes (1GB = 1024MB) and remember this value.
 
-Before running the command, make sure you open PojavLauncher and keep it running in the background (as long as it's on the login screen you're fine). The command syntax, in our case, is `jetsamctl -l <memory> PojavLauncher`, where `memory` is that value you grabbed earlier. This tells the jetsam framework that it's okay for PojavLauncher to use as much memory as it wants, although PojavLauncher will continue to keep way below that number. 
+Before running the command, make sure you open PojavLauncher and keep it running in the background (as long as it's open at all, you're good). The command syntax, in our case, is `jetsamctl -l <memory> PojavLauncher`, where `memory` is that value you grabbed earlier. This tells the jetsam framework that it's okay for PojavLauncher to use as much memory as it wants, although PojavLauncher will continue to keep way below that number. 
 
 
 ## Method 2: Messing around with Java arguments
