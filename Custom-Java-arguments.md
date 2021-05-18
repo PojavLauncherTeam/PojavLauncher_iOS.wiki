@@ -15,11 +15,6 @@ First, create the `/var/mobile/Documents/.pojavlauncher/overrideargs.txt` file. 
 
 `-Xmx3G`
 
-For general purpose improvements, try the following arguments (gathered from the [FeedTheBeast subreddit](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/)). This includes changes to how Java does garbage collecting and can improve performance when using modpacks. We removed the `-Xms` and `-Xmx` arguments, due to how this varies based on the iOS device in use (this is explained below).
-```
--XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
-```
-
 ## `-Xms` and `-Xmx`
 
 By default, PojavLauncher changes the `-Xms` and `-Xmx` values based on what iOS device is being used. The currently known values are at the bottom of this page.
