@@ -15,6 +15,12 @@ First, create the `/var/mobile/Documents/.pojavlauncher/overrideargs.txt` file. 
 
 `-Xmx3G`
 
+**Not all arguments will work with PojavLauncher.** This was brought to our attention on May 18, after someone tried using a set of arguments from the r/FeedTheBeast subreddit:
+```
+-XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+```
+If you get Cr4shed to say 0x68 and you're sure that the permissions for your files are correct, chances are that your arguments don't work.
+
 ## `-Xms` and `-Xmx`
 
 By default, PojavLauncher changes the `-Xms` and `-Xmx` values based on what iOS device is being used. The currently known values are at the bottom of this page.
@@ -33,9 +39,9 @@ All values are estimates. The real values will be slightly lower. The latest iOS
 
 | iPhone model  | Memory Allocation | Latest iOS |
 | ------------- | ------------- | ------------- |
-| iPhone 5s | 256 megabytes | iOS 12.5.2 |
-| iPhone 6  | 256 megabytes | iOS 12.5.2 |
-| iPhone 6 Plus | 256 megabytes | iOS 12.5.2 |
+| iPhone 5s | 256 megabytes | iOS 12.5.3 |
+| iPhone 6  | 256 megabytes | iOS 12.5.3 |
+| iPhone 6 Plus | 256 megabytes | iOS 12.5.3 |
 | iPhone 6s  | 512 megabytes | current |
 | iPhone 6s Plus | 512 megabytes | current |
 | iPhone SE (2016)  | 512 megabytes | current |
@@ -66,12 +72,12 @@ All values are estimates. The real values will be slightly lower. The latest iOS
 | iPad 6 | 768 megabytes | current | 
 | iPad 7 | 768 megabytes | current | 
 | iPad 8 | 768 megabytes | current | 
-| iPad Air | 256 megabytes  | iOS 12.5.2 |
+| iPad Air | 256 megabytes  | iOS 12.5.3 |
 | iPad Air 2 | 256 megabytes | current |
 | iPad Air 3 | 768 megabytes | current | 
 | iPad Air 4 | 1024 megabytes | current | 
-| iPad mini 2 | 256 megabytes | iOS 12.5.2 |
-| iPad mini 3 | 256 megabytes | iOS 12.5.2 |
+| iPad mini 2 | 256 megabytes | iOS 12.5.3 |
+| iPad mini 3 | 256 megabytes | iOS 12.5.3 |
 | iPad mini 4 | 512 megabytes | current | 
 | iPad mini 5  | 768 megabytes | current | 
 | iPad Pro 9.7"  | 512 megabytes | current | 
@@ -87,5 +93,5 @@ All values are estimates. The real values will be slightly lower. The latest iOS
 
 | iPod model  | Memory Allocation | Latest iOS |
 | ------------- | ------------- | ------------- |
-| iPod touch 6 | 256 megabytes | iOS 12.5.2 |
+| iPod touch 6 | 256 megabytes | iOS 12.5.3 |
 | iPod touch 7 | 512 megabytes | current |
