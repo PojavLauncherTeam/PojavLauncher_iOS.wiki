@@ -64,7 +64,7 @@ All values are estimates. The real values will be slightly lower. The latest iOS
 
 #### iPad
 
-**Note:** The iPad Pro 11" 1st gen and 12.9" 2nd gen can have either 4GB or 6GB of total memory. If your model has 1TB of storage, you will have 6GB. If not, you will have 4GB.
+**Note:** The iPad Pro 11" 1st gen and 12.9" 2nd gen can have either 4GB or 6GB of total memory. If your model has 1TB of storage, you will have 6GB. If not, you will have 4GB. The same concept applies to the iPad Pro 11” 3rd gen and 12.9” 5th gen: if your model has 1TB or higher, you have 16GB of total memory. If not, you have 8GB. 
 
 | iPad model  | Memory Allocation | Latest iPadOS | 
 | ------------- | ------------- | -----------------|
@@ -84,10 +84,12 @@ All values are estimates. The real values will be slightly lower. The latest iOS
 | iPad Pro 10.5" | 1024 megabytes | current | 
 | iPad Pro 11" 1st gen | 1024 or 1536 megabytes | current | 
 | iPad Pro 11" 2nd gen | 1536 megabytes | current | 
+| iPad Pro 11” 3rd gen | 2048 or 4096 megabytes | current |
 | iPad Pro 12.9" 1st gen | 1024 megabytes | current | 
 | iPad Pro 12.9" 2nd gen | 1024 megabytes | current | 
 | iPad Pro 12.9" 3rd gen  | 1024 or 1536 megabytes | current | 
 | iPad Pro 12.9" 4th gen  | 1536 megabytes | current | 
+| iPad Pro 12.9" 5th gen  | 2048 or 4096 megabytes | current | 
 
 #### iPod
 
