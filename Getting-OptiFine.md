@@ -4,12 +4,6 @@ If you're using v1.0, make sure to read the preparation info on the main page of
 
 ## Installation
 
-### Method A: Doregon's Repository
-
-As of this writing, Doregon does not have a pre-packaged copy of PojavOptiFine.
-
-### Method B: Manual
-
 You'll need a few things to go manually:
 
 * A working terminal or SSH client

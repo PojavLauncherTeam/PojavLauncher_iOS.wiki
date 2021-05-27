@@ -4,20 +4,6 @@ If you're using v1.0, make sure to read the preparation info on the main page of
 
 ## Installation
 
-### Method A: Doregon's Repository
-
-Doregon hosts PojavFabric, which is a pre-packaged version of the Fabric loader for PojavLauncher. 
-
-1. Add https://doregon.github.io/cydia to your package manager (even though it says Cydia, it works on all four package managers).
-
-2. Search for "PojavFabric". 
-
-3. Install the package.
-
-4. Scroll down on the package info page to the Changelig section and copy the first words "fabric-loader-...", and paste them into the version select screen.
-
-### Method B: Manual
-
 You'll need a few things to go manually:
 
 * A working terminal or SSH client
