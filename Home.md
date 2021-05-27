@@ -1,3 +1,5 @@
+## This wiki is moving to pojavlauncherteam.github.io! When it's complete, this wiki will be deleted.
+
 # Meet PojavLauncher
 The first port of Minecraft: Java Edition for jailbroken iOS devices! Based off of the Boardwalk project (and our work) from Android, this slim .deb packs a powerful punch, enabling you to enjoy the full Java Edition experience on your iPhone, iPad, or iPod! 
 
