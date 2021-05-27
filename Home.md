@@ -11,7 +11,7 @@ PojavLauncher is amazing, and surprisingly stable, and it wouldn't be this way w
 @khanhduytran0 - Lead iOS port developer  
 @artdeell - Lead developer  
 @LegacyGamerHD - Lead developer   
-@Mathius-Boulay  - Developer
+@Mathius-Boulay  - Developer  
 @Doregon - iOS port developer, PojavLauncher hosting on Doregon's Repository  
 @zhouwei - Original Boardwalk code   
 @Diatrus - PojavLauncher hosting on Procursus  
