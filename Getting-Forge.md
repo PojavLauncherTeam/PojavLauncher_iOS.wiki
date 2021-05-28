@@ -4,7 +4,7 @@ If you're using v1.0, make sure to read the preparation info on the main page of
 
 ## Installation
 
-You'll need a few things to go manually:
+You'll need a few things:
 
 * A working terminal or SSH client
 * Filza File Manager
